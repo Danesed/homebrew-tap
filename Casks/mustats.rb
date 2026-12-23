@@ -1,8 +1,8 @@
 # The cask for the Danesed/homebrew-tap repository. Scripts/cask.sh fills in the
 # version and checksum of a release and writes the result into a tap checkout.
 cask "mustats" do
-  version "0.3.1"
-  sha256 "207d4239a92d49bdf83237cc165e7161bf26c9f0eda4dabf64fe622bb859e81a"
+  version "0.3.2"
+  sha256 "37f84daf9b553fa5a0771ad936e4175128bbf5d1a8b5d02f06d4a10c47336ee1"
 
   url "https://github.com/Danesed/muStats/releases/download/v#{version}/muStats.dmg"
   name "μStats"
